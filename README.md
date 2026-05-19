@@ -1,12 +1,10 @@
 # DASHBOARD-DEVELOPMENT <br>
-
-
-
-
-
-
-
-
+COMPANY : CODTECH IT SOLUTIONS PVT.LTD <br>
+NAME : SURYA DAS MAHANTA <br>
+INTERN ID : CTIS8871<br>
+DOMAIN : DATA ANALYTICS<br>
+DURATION : 4 WEEKS<br>
+MENTOR : NEELA SANTHOSH KUMAR<br>
 
 # 📊 Task 3: Interactive Data Visualization Dashboard
 
